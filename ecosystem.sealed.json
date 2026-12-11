@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-php-web-services",
+  "iv": "4LOwehzXrTgicydP",
+  "authTag": "mzc1TottDeWOmpqI8pT96w",
+  "ciphertext": "TLBYNvKWRwmdU3J-XnQbl2cJpFvi_Xuu4AbvBaQ6_kXK3zTIWSdCpzQsTsQOcmsN5XBAenFPuq5RD0RHhbm0B7MDBHWq2txmvYtyNjC5xMvnn_ocyKRmuCcMU-BeJqpQT4a4A6r38LDObB08Hx7J9HZ94tk0zOfUvkkCT1qYveiP97Ky10M0ixPmJ9OVBrirZvUZ_QCXRlMRBbEVFgEcbrlH3c0Gy9si5EKxRa9qZqJpVa9AAHvshlO69o4SYd_eL9bR6eM68Gs6LGV5yKIVuBYoSQa2OkExl6aIBQsjECWc-N4vSHjd4hSB9flTNE8mZ6nWOEReeEG3RImQhTuIww9nsMLnNqzalR13WArgLoE0B6L8GL82J18wWMolvcsWpfy2R1GSPy1iR_1lHpWMtTXzyzbaPsxSLK05_eDzODRpJODxZMTbEjoLgSoYwXP0toBZclXowqcAR2Y4igJKMK8bAK9qgrhvAqmY94gJN4uWbEe0XZvTt7nD5URgA23LyRdUOV8j3r-dfab0WeQbHCNim2zY6V0ipV6fjiGn3qFuX9_FvPXLHoe1Ey4F-ZijE1tAwQf9U7tqHTEKTDEQZ-5TV-FibWyiT0GkEb2JY0uIsziItuKLcoT7CJ_t1C4FrSb7zgx2zhjWbJmiJhcoXAM16FDtQ5IBUJdpmBuJ9_xgnOjqEue9wmIbszRP2T5xC2uEHMrPCL_o7cZgsd0UJpnw2Dgq9mqs-5RIE8WKnEO_Ig",
+  "encryptedAt": "2026-12-11T10:25:06.970Z"
+}
