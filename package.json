@@ -1,5 +1,5 @@
 {
-  "name": "eco-php-web-services",
+  "name": "@eco/php-web-services",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
